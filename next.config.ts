@@ -16,7 +16,8 @@ const nextConfig: NextConfig = {
       },
     },
   },
-  output: 'export',
+  output: "export",
+  basePath: "/cv-site",
   images: {
     unoptimized: true,
   },
