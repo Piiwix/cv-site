@@ -106,7 +106,7 @@ export default function CVPage() {
                 <h2 id="soft-heading" className="text-xs font-bold uppercase tracking-wider text-orange-400 mb-2">
                   Qualités
                 </h2>
-                <p className="text-slate-300">Esprit d&apos;équipe, patient, autodidacte</p>
+                <p className="text-slate-300">Esprit d&apos;équipe, curieux, autodidacte</p>
               </div>
               <div>
                 <h2 className="text-xs font-bold uppercase tracking-wider text-orange-400 mb-2">
